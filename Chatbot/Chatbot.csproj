@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <!-- .NET 8 yoksa makinedeki daha yeni .NET sürümüyle de çalışsın -->
+    <RollForward>LatestMajor</RollForward>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Chatbot</RootNamespace>
+    <AssemblyName>Chatbot</AssemblyName>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Örnek ayar dosyası çıktı klasörüne kopyalanır; asıl ayarlar.json (API anahtarı) depoya eklenmez -->
+    <None Include="ayarlar.ornek.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="ayarlar.json" Condition="Exists('ayarlar.json')" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

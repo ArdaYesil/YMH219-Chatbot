@@ -1,0 +1,27 @@
+# Visual Studio / .NET derleme çıktıları
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ll]og/
+TestResults/
+*.log
+.vscode/
+.idea/
+
+# Kişisel ayarlar: bulut API anahtarı içerebilir, depoya YÜKLENMEZ.
+# Örnek dosya: Chatbot/ayarlar.ornek.json
+ayarlar.json
+*.secret.json
+.env
+
+# Uygulamanın dışa aktardığı sohbet dosyaları
+sohbet_*.json
+sohbet_*.txt

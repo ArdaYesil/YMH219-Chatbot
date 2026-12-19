@@ -1,0 +1,20 @@
+{
+  // Bu dosyayı aynı klasöre "ayarlar.json" adıyla kopyalayıp düzenleyin.
+  // ayarlar.json .gitignore ile depo dışında tutulur: API anahtarınız GitHub'a yüklenmez.
+
+  // "Ollama" = bilgisayarda yerel çalışan model (ücretsiz, anahtar gerekmez)
+  // "OpenAI" = OpenAI uyumlu bulut API (OpenAI, Groq, OpenRouter ...)
+  "Saglayici": "Ollama",
+  "OllamaAdres": "http://localhost:11434",
+
+  // Bulut API kullanılacaksa:
+  //   OpenAI : https://api.openai.com/v1
+  //   Groq   : https://api.groq.com/openai/v1
+  "ApiAdres": "https://api.openai.com/v1",
+  "ApiAnahtari": "",
+
+  // Boş bırakılırsa servisteki ilk model seçilir (ör. "llama3.2", "gpt-4o-mini")
+  "Model": "",
+  "ZamanAsimiSaniye": 120,
+  "MaxBaglamMesaji": 20
+}
